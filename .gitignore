@@ -1,0 +1,5 @@
+node_modules
+.env
+.vercel
+
+tourmanagementsystem-3651f-firebase-adminsdk.json
